@@ -1,0 +1,12 @@
+aiodns
+aiohttp
+beautifulsoup4
+ccxt
+cryptography
+numpy
+pandas
+peewee
+protobuf
+python-telegram-bot==20.3
+requests
+yfinance

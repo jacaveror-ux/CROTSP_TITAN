@@ -1,0 +1,9 @@
+{
+    "exchange": "coinbase",
+    "api_key": "TU_API_KEY",
+    "api_secret": "TU_API_SECRET",
+    "telegram_token": "TU_TELEGRAM_BOT_TOKEN",
+    "telegram_chat_id": "TU_CHAT_ID",
+    "pairs": ["BTC/USD", "ETH/USD", "XRP/USD"],
+    "src_level": 7
+}
